@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Optimization -->
+    <title>Raja Vamshi Ranga | Nokia FlowOne & OSS/BSS Developer Portfolio</title>
+    <meta name="description" content="Professional portfolio of Raja Vamshi Ranga, a specialized Nokia FlowOne Developer with 3.9 years of experience. Expertise in Telecom OSS/BSS, CDPA, CDFF, CDFF-E, InstantLink BST tools, and catalog fulfillment." />
+    <meta name="keywords" content="Raja Vamshi Ranga, Nokia FlowOne, FlowOne Developer, OSS, BSS, CDPA, CDFF, CDFF-E, InstantLink, BST logics, Telecom Developer, TCS, Infinite Computer Solutions, OSS/BSS Kuwait, Saudi Telecom" />
+    <meta name="author" content="Raja Vamshi Ranga" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <!-- Background Canvas for Three.js 3D network flow scene -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Custom Cursor Glow -->
+    <div id="custom-cursor-glow" class="cursor-glow"></div>
+
+    <!-- Premium Loader Screen -->
+    <div id="loader-screen" class="loader-container">
+      <div class="loader-content">
+        <div class="loader-logo">
+          <span class="logo-bracket">[</span>
+          <span class="logo-text">FLOWONE</span>
+          <span class="logo-bracket">]</span>
+        </div>
+        <div class="loader-bar-wrapper">
+          <div id="loader-bar" class="loader-bar"></div>
+        </div>
+        <div id="loader-status" class="loader-status">Initializing network pipeline...</div>
+      </div>
+    </div>
+
+    <!-- Custom Header/Navigation Bar -->
+    <header class="main-header glass-panel">
+      <div class="logo">
+        <span class="bracket">&lt;</span> RVR <span class="bracket">/&gt;</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#hero" id="nav-hero-link" class="nav-link active">Home</a>
+        <a href="#about" id="nav-about-link" class="nav-link">Expertise</a>
+        <a href="#timeline" id="nav-timeline-link" class="nav-link">Journey</a>
+        <a href="#projects" id="nav-projects-link" class="nav-link">Projects</a>
+        <a href="#contact" id="nav-contact-link" class="nav-link">Connect</a>
+      </nav>
+      <div class="header-cta">
+        <a href="mailto:rajavamshiranga@gmail.com" id="header-contact-btn" class="shiny-btn">Get In Touch</a>
+      </div>
+    </header>
+
+    <!-- Scroll Container for Sections -->
+    <main class="scroll-container">
+      
+      <!-- HERO SECTION -->
+      <section id="hero" class="section-content">
+        <div class="hero-wrapper">
+          <div class="hero-badge glass-panel">
+            <span class="pulse-dot"></span> Nokia FlowOne CDPA / CDFF / CDFF-E Specialist
+          </div>
+          <h1 class="hero-title">
+            <span class="text-gradient">RAJA VAMSHI</span> <br />
+            <span class="text-glow">RANGA</span>
+          </h1>
+          <p class="hero-subtitle">
+            Orchestrating complex telecom data flows and service activation catalog deployments. 
+            Providing seamless service fulfillment solutions for leading global networks.
+          </p>
+          <div class="hero-actions">
+            <a href="#about" id="hero-explore-btn" class="glow-btn">Explore Journey</a>
+            <a href="#contact" id="hero-connect-btn" class="outline-btn">Let's Connect</a>
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <span class="scroll-mouse"><span class="wheel"></span></span>
+          <span class="scroll-label">Scroll to Connect</span>
+        </div>
+      </section>
+
+      <!-- EXPERTISE / ABOUT SECTION (BENTO GRID) -->
+      <section id="about" class="section-content">
+        <div class="section-header">
+          <span class="section-num">01 //</span>
+          <h2 class="section-title text-gradient">Core Expertise</h2>
+        </div>
+        <div class="bento-grid">
+          <!-- Bento Box 1: Experience summary -->
+          <div class="bento-box glass-panel col-span-2 row-span-1 border-glow animate-on-scroll">
+            <div class="bento-icon-wrapper blue-glow">
+              <i class="fa-solid fa-server"></i>
+            </div>
+            <h3>Telecom OSS/BSS Developer</h3>
+            <p>
+              A focused Software Developer with <strong>3.9 years of experience</strong> working on critical Nokia FlowOne fulfillment frameworks, specializing in the deployment, orchestration, and migration of telecom system configurations.
+            </p>
+            <div class="stats-row">
+              <div class="stat-item">
+                <span class="stat-number">3.9+</span>
+                <span class="stat-label">Years Exp.</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">2+</span>
+                <span class="stat-label">Clients (Nokia)</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">4+</span>
+                <span class="stat-label">OSS/BSS Projects</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento Box 2: Nokia FlowOne Skills -->
+          <div class="bento-box glass-panel col-span-1 row-span-2 border-glow animate-on-scroll">
+            <div class="bento-icon-wrapper cyan-glow">
+              <i class="fa-solid fa-diagram-project"></i>
+            </div>
+            <h3>FlowOne Architecture</h3>
+            <p>Deep expertise in Nokia FlowOne components and mechanisms:</p>
+            <ul class="skills-list">
+              <li><span class="tag">FlowOne CDPA</span></li>
+              <li><span class="tag">FlowOne CDFF</span></li>
+              <li><span class="tag">FlowOne CDFF-E</span></li>
+              <li><span class="tag">InstantLink BST Tools</span></li>
+              <li><span class="tag">Designer Tool</span></li>
+              <li><span class="tag">Catalog Implementation</span></li>
+              <li><span class="tag">Lookup Tables</span></li>
+              <li><span class="tag">FO 19 &rarr; FO 23 Migration</span></li>
+            </ul>
+          </div>
+
+          <!-- Bento Box 3: Technical Skills/Methodologies -->
+          <div class="bento-box glass-panel col-span-1 row-span-1 border-glow animate-on-scroll">
+            <div class="bento-icon-wrapper purple-glow">
+              <i class="fa-solid fa-code-branch"></i>
+            </div>
+            <h3>Tools & Workflow</h3>
+            <p>Maintaining high standards through industry best practices:</p>
+            <ul class="tag-row">
+              <span class="tag-outline"><i class="fab fa-git-alt"></i> GIT</span>
+              <span class="tag-outline"><i class="fab fa-jira"></i> JIRA</span>
+              <span class="tag-outline">Excel Catalog</span>
+              <span class="tag-outline">LLD & HLD Design</span>
+              <span class="tag-outline">UT Reports</span>
+              <span class="tag-outline">MOP Deployment</span>
+            </ul>
+          </div>
+
+          <!-- Bento Box 4: Key Specialties -->
+          <div class="bento-box glass-panel col-span-2 row-span-1 border-glow animate-on-scroll">
+            <div class="bento-icon-wrapper green-glow">
+              <i class="fa-solid fa-shuffle"></i>
+            </div>
+            <h3>Integration & Automation</h3>
+            <p>
+              Expertise in automating service fulfillment pathways and Network Element Integration (NEI). Skilled in translating high-level designs (HLD) into functional database lookups and routing rules.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TIMELINE / JOURNEY SECTION -->
+      <section id="timeline" class="section-content">
+        <div class="section-header">
+          <span class="section-num">02 //</span>
+          <h2 class="section-title text-gradient">Professional Journey</h2>
+        </div>
+        
+        <div class="timeline-container">
+          <!-- Central Connecting Track -->
+          <div class="timeline-track"></div>
+
+          <!-- Journey Item 1: Infinite Computer Solutions -->
+          <div class="timeline-card-wrapper left-side animate-on-scroll">
+            <div class="timeline-dot blue-pulse"></div>
+            <div class="timeline-card-body glass-panel border-glow">
+              
+              <!-- Card Header -->
+              <div class="card-header-row">
+                <div class="company-info">
+                  <h3>Infinite Computer Solutions (ICS)</h3>
+                  <span class="client-badge"><i class="fa-solid fa-network-wired"></i> Client: Nokia</span>
+                </div>
+                <div class="duration-pill blue-glow">Oct 2024 &ndash; Present</div>
+              </div>
+
+              <!-- Card Divider -->
+              <div class="card-divider"></div>
+
+              <!-- Card Grid Content (Dual-Pane) -->
+              <div class="card-grid">
+                
+                <!-- Left Pane: Role Metadata -->
+                <div class="card-meta-pane">
+                  <div class="meta-item">
+                    <span class="meta-label">Designation</span>
+                    <span class="meta-value text-gradient">Flowone Developer</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Domain</span>
+                    <span class="meta-value">Telecom OSS/BSS</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Focus Area</span>
+                    <span class="meta-value">Order Orchestration</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Integrations</span>
+                    <span class="meta-value">NEI Deployments</span>
+                  </div>
+                </div>
+
+                <!-- Right Pane: Responsibilities & Operations -->
+                <div class="card-ops-pane">
+                  <h4 class="ops-title">Operations & Responsibilities</h4>
+                  <ul class="timeline-bullet-points">
+                    <li>Execute takeover of new Change Requests (CR) and Work Packages (WP) from client teams.</li>
+                    <li>Prepare detailed impact analysis and efforts estimations to secure client approvals.</li>
+                    <li>Deliver design and implementation specifications based on LLD and HLD architectures.</li>
+                    <li>Orchestrate NEI deployments and provide live production server support.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Card Footer: Tech Tags -->
+              <div class="card-footer-tags">
+                <span class="footer-tag"><i class="fa-solid fa-cube"></i> CDPA</span>
+                <span class="footer-tag"><i class="fa-solid fa-cubes"></i> CDFF</span>
+                <span class="footer-tag"><i class="fa-solid fa-code"></i> BST logics</span>
+                <span class="footer-tag"><i class="fa-solid fa-shield-halved"></i> NEI</span>
+                <span class="footer-tag"><i class="fa-brands fa-git-alt"></i> GIT</span>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Journey Item 2: Tata Consultancy Services -->
+          <div class="timeline-card-wrapper right-side animate-on-scroll">
+            <div class="timeline-dot cyan-pulse"></div>
+            <div class="timeline-card-body glass-panel border-glow">
+              
+              <!-- Card Header -->
+              <div class="card-header-row">
+                <div class="company-info">
+                  <h3>Tata Consultancy Services (TCS)</h3>
+                  <span class="client-badge"><i class="fa-solid fa-network-wired"></i> Client: Nokia</span>
+                </div>
+                <div class="duration-pill cyan-glow">Jan 2022 &ndash; Sep 2024</div>
+              </div>
+
+              <!-- Card Divider -->
+              <div class="card-divider"></div>
+
+              <!-- Card Grid Content (Dual-Pane) -->
+              <div class="card-grid">
+                
+                <!-- Left Pane: Role Metadata -->
+                <div class="card-meta-pane">
+                  <div class="meta-item">
+                    <span class="meta-label">Designation</span>
+                    <span class="meta-value text-gradient">Flowone Developer</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Domain</span>
+                    <span class="meta-value">Service Activation</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Duration</span>
+                    <span class="meta-value">2.9 Years</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Migration</span>
+                    <span class="meta-value">FO 19 &rarr; FO 23</span>
+                  </div>
+                </div>
+
+                <!-- Right Pane: Responsibilities & Operations -->
+                <div class="card-ops-pane">
+                  <h4 class="ops-title">Operations & Responsibilities</h4>
+                  <ul class="timeline-bullet-points">
+                    <li>Developed and configured solutions using InstantLink BST logics, Catalog mappings, and Lookup tables.</li>
+                    <li>Managed server-to-server migrations and complex configuration porting.</li>
+                    <li>Authored low-level designs (LLD), deployment Methods of Procedure (MOP), and unit test reports.</li>
+                    <li>Supported UAT/SIT testing phases and coordinated merges using Git/Jira pipelines.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Card Footer: Tech Tags -->
+              <div class="card-footer-tags">
+                <span class="footer-tag"><i class="fa-solid fa-cube"></i> CDFF-E</span>
+                <span class="footer-tag"><i class="fa-solid fa-terminal"></i> InstantLink</span>
+                <span class="footer-tag"><i class="fa-solid fa-database"></i> Lookup Tables</span>
+                <span class="footer-tag"><i class="fa-solid fa-shuffle"></i> Migration</span>
+                <span class="footer-tag"><i class="fa-brands fa-jira"></i> JIRA</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SHOWCASE SECTION -->
+      <section id="projects" class="section-content">
+        <div class="section-header">
+          <span class="section-num">03 //</span>
+          <h2 class="section-title text-gradient">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card glass-panel border-glow animate-on-scroll" id="project-moc">
+            <div class="project-badge">Kuwait</div>
+            <div class="project-icon"><i class="fa-solid fa-building-flag"></i></div>
+            <h3>MOC Kuwait</h3>
+            <p class="project-desc">
+              Ministry of Communication Kuwait - Service fulfillment and flow management orchestration using Nokia FlowOne frameworks, securing reliable telecommunications routing.
+            </p>
+            <div class="project-tags">
+              <span>FlowOne</span>
+              <span>BST Logics</span>
+              <span>NEI</span>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card glass-panel border-glow animate-on-scroll" id="project-stc">
+            <div class="project-badge">Kuwait</div>
+            <div class="project-icon"><i class="fa-solid fa-tower-cell"></i></div>
+            <h3>STC Kuwait</h3>
+            <p class="project-desc">
+              Saudi Telecom Company Kuwait - Deployment of order catalog mappings and network integrations to support service activation workflows and system catalog designs.
+            </p>
+            <div class="project-tags">
+              <span>CDFF</span>
+              <span>InstantLink</span>
+              <span>Catalog</span>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card glass-panel border-glow animate-on-scroll" id="project-mobily-b2c">
+            <div class="project-badge">Saudi Arabia</div>
+            <div class="project-icon"><i class="fa-solid fa-users"></i></div>
+            <h3>Mobily B2C</h3>
+            <p class="project-desc">
+              CSG Client, Fixedline Project - Building B2C order management activation templates, creating database lookup procedures for individual fixedline service allocations.
+            </p>
+            <div class="project-tags">
+              <span>BST Logics</span>
+              <span>Fixedline</span>
+              <span>Lookup Tables</span>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card glass-panel border-glow animate-on-scroll" id="project-mobily-b2b">
+            <div class="project-badge">Saudi Arabia</div>
+            <div class="project-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <h3>Mobily B2B</h3>
+            <p class="project-desc">
+              SRI to UIV Migration Project - Executing server-to-server migrations, upgrading network interface mappings from legacy SRI structures to unified UIV database structures.
+            </p>
+            <div class="project-tags">
+              <span>Migration</span>
+              <span>FO 19 &rarr; FO 23</span>
+              <span>Database Upgrade</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section-content">
+        <div class="section-header">
+          <span class="section-num">04 //</span>
+          <h2 class="section-title text-gradient">Connect</h2>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Contact Info Card -->
+          <div class="contact-info glass-panel border-glow animate-on-scroll">
+            <h3>Raja Vamshi Ranga</h3>
+            <p class="contact-lead">Telecom OSS/BSS & FlowOne Developer</p>
+            
+            <div class="contact-details">
+              <a href="mailto:rajavamshiranga@gmail.com" class="contact-item" id="contact-email">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <span class="label">Email</span>
+                  <span class="value">rajavamshiranga@gmail.com</span>
+                </div>
+              </a>
+              <a href="tel:+917032074873" class="contact-item" id="contact-phone">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <span class="label">Phone</span>
+                  <span class="value">+91 7032074873</span>
+                </div>
+              </a>
+              <div class="contact-item" id="contact-location">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <div>
+                  <span class="label">Location</span>
+                  <span class="value">Jagtial, Telangana, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://linkedin.com" target="_blank" class="social-btn" id="social-linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://github.com" target="_blank" class="social-btn" id="social-github" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="mailto:rajavamshiranga@gmail.com" class="social-btn" id="social-mail" aria-label="Email"><i class="fa-solid fa-paper-plane"></i></a>
+            </div>
+          </div>
+
+          <!-- Contact Form / Interactive Terminal Console -->
+          <div class="contact-console glass-panel border-glow animate-on-scroll">
+            <div class="console-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="console-title">instantlink_bst_tool_session.sh</span>
+            </div>
+            <div class="console-body">
+              <div class="console-log">
+                <span class="prompt">rvr@flowone-svr:~$</span> ./send_message.sh <br />
+                <span class="system-msg">Checking database configuration... [OK]</span><br />
+                <span class="system-msg">Awaiting user input parameters...</span>
+              </div>
+              <form id="contact-form" class="console-form" onsubmit="event.preventDefault(); alert('Message simulation sent! Thank you.');">
+                <div class="form-group">
+                  <label for="form-name">PARAM_SENDER_NAME:</label>
+                  <input type="text" id="form-name" required placeholder="Enter your name" class="console-input" />
+                </div>
+                <div class="form-group">
+                  <label for="form-email">PARAM_SENDER_EMAIL:</label>
+                  <input type="email" id="form-email" required placeholder="Enter your email" class="console-input" />
+                </div>
+                <div class="form-group">
+                  <label for="form-message">PARAM_MESSAGE_PAYLOAD:</label>
+                  <textarea id="form-message" required rows="3" placeholder="Enter your message" class="console-input"></textarea>
+                </div>
+                <button type="submit" id="form-submit-btn" class="console-btn">
+                  <i class="fa-solid fa-terminal"></i> RUN bst_dispatch.sh
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <p>&copy; 2026 Raja Vamshi Ranga. Built with Three.js & Vanilla CSS. All Rights Reserved.</p>
+        </footer>
+      </section>
+
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
